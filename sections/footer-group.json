@@ -1,1 +1,129 @@
-{"type":"footer","name":"Footer group","sections":{"text-with-icons":{"type":"text-with-icons","blocks":{"free-shipping":{"type":"item","settings":{"icon":"picto-box","mobile_icon_width":24,"icon_width":24,"icon_background_type":"none","icon_background":"","icon_color":"","title":"Free shipping","content":"<p>Tell your customers about your shipping offer.<\/p>"}},"customer-support":{"type":"item","settings":{"icon":"picto-customer-support","mobile_icon_width":24,"icon_width":24,"icon_background_type":"none","icon_background":"","icon_color":"","title":"Customer service","content":"<p>Tell your customers how they can reach you.<\/p>"}},"discount":{"type":"item","settings":{"icon":"picto-coupon","mobile_icon_width":24,"icon_width":24,"icon_background_type":"none","icon_background":"","icon_color":"","title":"Refer a friend","content":"<p>Tell your customers about your promotional offers.<\/p>"}},"payment":{"type":"item","settings":{"icon":"picto-lock","mobile_icon_width":24,"icon_width":24,"icon_background_type":"none","icon_background":"","icon_color":"","title":"Secure payment","content":"<p>Tel your customers about your payment methods.<\/p>"}}},"block_order":["free-shipping","customer-support","discount","payment"],"disabled":true,"settings":{"full_width":true,"stack_on_mobile":false,"title":"","heading_tag":"h6","text_alignment":"center","icon_spacing":"small","background":"","background_gradient":"","text_color":""}},"footer":{"type":"footer","blocks":{"newsletter":{"type":"newsletter","settings":{"image_width":150,"heading_size":"h3","title":"Op de hoogte blijven van de laatste trends en aanbiedingen?","content":"<p>Door in te schrijven, blijf je op de hoogte van de laatste trends en aanbiedingen.<\/p>"}},"links":{"type":"links","settings":{"menu":"footer","show_menu_title":true,"menu_title":""}},"text":{"type":"text","settings":{"title":"Contact","content":"<p>Onze klantenservice staat 24\/7 klaar om al jouw vragen te beantwoorden. We streven ernaar om e-mails en contactformulieren binnen 24 uur te beantwoorden.<\/p><h4>Over ons<\/h4><p><strong>Telefoon:<\/strong>&nbsp;+31647017356<\/p><p><strong>E-mail:<\/strong>&nbsp;info@zarado.nl<\/p><p><strong>Bedrijfsadres:<\/strong>&nbsp;Ericssonstraat 2, 5121 ML Rijen, Netherlands (Geen bezoekadres)<\/p><p><strong>Bedrijfsnaam<\/strong>: Rave Online<\/p>","enable_follow_on_shop":false}}},"block_order":["newsletter","links","text"],"settings":{"show_social_media":true,"show_payment_icons":true,"show_policy_links":false,"show_country_selector":false,"show_country_flag":false,"show_country_name":false,"show_locale_selector":false}}},"order":["text-with-icons","footer"]}
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "text-with-icons": {
+      "type": "text-with-icons",
+      "blocks": {
+        "trust_1": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "mobile_icon_width": 24,
+            "icon_width": 24,
+            "icon_background_type": "circle",
+            "icon_background": "#e6f2fb",
+            "icon_color": "#0077c8",
+            "title": "Livraison offerte dès 50 €",
+            "content": "<p>Colis suivi, livré en 4 à 9 jours ouvrés.</p>"
+          }
+        },
+        "trust_2": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-return",
+            "mobile_icon_width": 24,
+            "icon_width": 24,
+            "icon_background_type": "circle",
+            "icon_background": "#e6f2fb",
+            "icon_color": "#0077c8",
+            "title": "Retours sous 60 jours",
+            "content": "<p>Échange possible sur simple demande.</p>"
+          }
+        },
+        "trust_3": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "mobile_icon_width": 24,
+            "icon_width": 24,
+            "icon_background_type": "circle",
+            "icon_background": "#e6f2fb",
+            "icon_color": "#0077c8",
+            "title": "Paiement sécurisé",
+            "content": "<p>Vos données de paiement sont chiffrées.</p>"
+          }
+        },
+        "trust_4": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "mobile_icon_width": 24,
+            "icon_width": 24,
+            "icon_background_type": "circle",
+            "icon_background": "#e6f2fb",
+            "icon_color": "#0077c8",
+            "title": "Service client 7j/7",
+            "content": "<p>Réponse sous 12 heures à info@ginono.com.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "trust_1",
+        "trust_2",
+        "trust_3",
+        "trust_4"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "title": "",
+        "heading_tag": "h6",
+        "text_alignment": "center",
+        "icon_spacing": "small",
+        "background": "#ffffff",
+        "background_gradient": "",
+        "text_color": ""
+      },
+      "disabled": true
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "newsletter": {
+          "type": "newsletter",
+          "settings": {
+            "image_width": 150,
+            "heading_size": "h3",
+            "title": "Restez informé(e)",
+            "content": "<p>Nouveautés et offres en avant-première : inscrivez-vous à notre newsletter.</p>"
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "menu-de-bas-de-page",
+            "show_menu_title": true,
+            "menu_title": "Informations"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "title": "Service client",
+            "content": "<p><strong>Lun. – ven. :</strong> 8h00 – 17h00<br/><strong>Sam. – dim. :</strong> 9h00 – 16h00</p><p>Réponse moyenne sous 12 heures.<br/><a href=\"mailto:info@ginono.com\">info@ginono.com</a></p><p><a href=\"/pages/contact\">Contactez-nous</a> · <a href=\"/apps/parcelpanel\">Suivre ma commande</a></p>",
+            "enable_follow_on_shop": false
+          }
+        }
+      },
+      "block_order": [
+        "newsletter",
+        "links",
+        "text"
+      ],
+      "settings": {
+        "show_social_media": true,
+        "show_payment_icons": true,
+        "show_policy_links": false,
+        "show_country_selector": false,
+        "show_country_flag": false,
+        "show_country_name": false,
+        "show_locale_selector": false
+      }
+    }
+  },
+  "order": [
+    "text-with-icons",
+    "footer"
+  ]
+}
