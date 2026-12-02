@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "slideshow_VAbccy": {
@@ -7,7 +16,6 @@
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/outerwear-minimal-5.jpg",
-            "mobile_image": "",
             "content_max_width": 640,
             "mobile_text_position": "place-self-end-start text-start",
             "desktop_text_position": "sm:place-self-end-start sm:text-start",
@@ -29,7 +37,6 @@
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/cc1_efd8ad64-cc48-422f-859b-0a12bdc9678a.png",
-            "mobile_image": "",
             "content_max_width": 640,
             "mobile_text_position": "place-self-end-start text-start",
             "desktop_text_position": "sm:place-self-end-start sm:text-start",
@@ -61,7 +68,7 @@
         "transition_type": "fade_with_text",
         "autoplay": true,
         "cycle_speed": 6,
-        "background": "#151515",
+        "background": "#FFFFFF",
         "background_gradient": ""
       }
     },
@@ -73,7 +80,6 @@
           "disabled": true,
           "settings": {
             "collection": "hauts",
-            "image": "",
             "subheading": "",
             "title": "HAUTS & BLOUSES",
             "url": "shopify://collections/hauts",
@@ -331,7 +337,6 @@
         "enable_parallax": false,
         "image_size": "auto",
         "image": "shopify://shop_images/Gemini_Generated_Image_ej4vv0ej4vv0ej4v_1.jpg",
-        "mobile_image": "",
         "mobile_text_position": "place-self-center text-center",
         "desktop_text_position": "sm:place-self-center sm:text-center",
         "text_color": "#ffffff",
@@ -458,7 +463,6 @@
         "subheading": "",
         "title": "Vous avez des questions ?",
         "content": "<p>Consultez notre <a href=\"/pages/foire-aux-questions-faq\">page des questions fréquentes</a>. Vous ne trouvez pas la réponse ? Contactez notre service client.</p>",
-        "team_avatar": "",
         "team_avatar_width": 160,
         "support_hours": "Notre service client est disponible du lundi au vendredi de 8h00 à 17h00, et le week-end de 9h00 à 16h00.",
         "answer_time": "Délai de réponse moyen : 12 heures",
