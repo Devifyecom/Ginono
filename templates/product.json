@@ -7,6 +7,12 @@
           "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {}
         },
+        "gn_pills": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "{%- render 'gn-product-pills' -%}"
+          }
+        },
         "title": {
           "type": "title",
           "settings": {
@@ -23,13 +29,19 @@
             "show_taxes_notice": false
           }
         },
+        "gn_usp_list": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "{%- render 'gn-usp-list' -%}"
+          }
+        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
             "hide_sold_out_variants": false,
             "stack_blocks": true,
-            "selector_style": "block",
-            "swatch_selector_style": "swatch",
+            "selector_style": "dropdown",
+            "swatch_selector_style": "none",
             "variant_image_options": "",
             "size_chart_page": ""
           }
@@ -49,10 +61,10 @@
             "payment_button_text_color": ""
           }
         },
-        "gn_usp": {
+        "gn_delivery": {
           "type": "liquid",
           "settings": {
-            "liquid": "{%- render 'gn-usp' -%}"
+            "liquid": "{%- render 'gn-delivery-box' -%}"
           }
         },
         "description": {
@@ -62,53 +74,25 @@
             "icon_width": 20,
             "collapse_content": false
           }
-        },
-        "tab_shipping": {
-          "type": "collapsible_text",
-          "settings": {
-            "icon": "picto-truck",
-            "icon_width": 20,
-            "title": "Livraison & retours",
-            "content": "<p><strong>Livraison suivie</strong> offerte dès 50 € d'achat (6,95 € en dessous). Préparation sous 1 à 2 jours ouvrés, livraison en 3 à 7 jours ouvrés. Vous recevez un e-mail de suivi dès l'expédition.</p><p><strong>Retours sous 60 jours</strong> après la livraison, article non porté et avec ses étiquettes. Les frais de retour sont à votre charge ; remboursement sous 7 jours ouvrés après réception. Échange possible sur demande à info@ginono.com.</p>"
-          }
-        },
-        "tab_payment": {
-          "type": "collapsible_text",
-          "settings": {
-            "icon": "picto-lock",
-            "icon_width": 20,
-            "title": "Paiement sécurisé",
-            "content": "<p>Le paiement s'effectue via une connexion chiffrée. Vos données bancaires sont transmises de manière sécurisée et ne sont jamais conservées sur notre site.</p>"
-          }
-        },
-        "tab_care": {
-          "type": "collapsible_text",
-          "settings": {
-            "icon": "picto-love",
-            "icon_width": 20,
-            "title": "Conseils d'entretien",
-            "content": "<p>Pour préserver la tenue et les couleurs de votre article, suivez toujours les indications de l'étiquette intérieure. En règle générale : lavage délicat à basse température ou à la main, pas de sèche-linge, séchage à plat et repassage doux sur l'envers. Pour le cuir, utilisez un chiffon doux et un soin adapté.</p>"
-          }
         }
       },
       "block_order": [
         "judge_me_reviews_preview_badge_rRjzKx",
+        "gn_pills",
         "title",
         "badges",
         "price",
+        "gn_usp_list",
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
-        "gn_usp",
-        "description",
-        "tab_shipping",
-        "tab_payment",
-        "tab_care"
+        "gn_delivery",
+        "description"
       ],
       "custom_css": [],
       "settings": {
         "full_width": true,
-        "show_fixed_add_to_cart": true,
+        "show_fixed_add_to_cart": false,
         "desktop_media_width": 55,
         "desktop_media_layout": "grid_highlight",
         "mobile_media_size": "expanded",
@@ -173,23 +157,23 @@
             "mobile_icon_width": 24,
             "icon_width": 32,
             "icon_background_type": "circle",
-            "icon_background": "#e6f2fb",
-            "icon_color": "#0077c8",
+            "icon_background": "",
+            "icon_color": "#0f99f5",
             "title": "Livraison offerte dès 50 €",
-            "content": "<p>Colis suivi, livré en 4 à 9 jours ouvrés.</p>"
+            "content": "<p>Livraison suivie en 4 à 9 jours ouvrés. Retours possibles jusqu'à 60 jours après réception.</p>"
           }
         },
         "trust_2": {
           "type": "item",
           "settings": {
-            "icon": "picto-return",
+            "icon": "picto-customer-support",
             "mobile_icon_width": 24,
             "icon_width": 32,
             "icon_background_type": "circle",
-            "icon_background": "#e6f2fb",
-            "icon_color": "#0077c8",
-            "title": "Retours sous 60 jours",
-            "content": "<p>Échange possible sur simple demande.</p>"
+            "icon_background": "",
+            "icon_color": "#0f99f5",
+            "title": "Service client",
+            "content": "<p>Une question ? Écrivez-nous à info@ginono.com, réponse sous 12 heures, 7j/7.</p>"
           }
         },
         "trust_3": {
@@ -199,31 +183,17 @@
             "mobile_icon_width": 24,
             "icon_width": 32,
             "icon_background_type": "circle",
-            "icon_background": "#e6f2fb",
-            "icon_color": "#0077c8",
+            "icon_background": "",
+            "icon_color": "#0f99f5",
             "title": "Paiement sécurisé",
-            "content": "<p>Vos données de paiement sont chiffrées.</p>"
-          }
-        },
-        "trust_4": {
-          "type": "item",
-          "settings": {
-            "icon": "picto-customer-support",
-            "mobile_icon_width": 24,
-            "icon_width": 32,
-            "icon_background_type": "circle",
-            "icon_background": "#e6f2fb",
-            "icon_color": "#0077c8",
-            "title": "Service client 7j/7",
-            "content": "<p>Réponse sous 12 heures à info@ginono.com.</p>"
+            "content": "<p>Vos données de paiement sont traitées en toute sécurité.</p>"
           }
         }
       },
       "block_order": [
         "trust_1",
         "trust_2",
-        "trust_3",
-        "trust_4"
+        "trust_3"
       ],
       "settings": {
         "full_width": true,
@@ -237,87 +207,25 @@
         "text_color": ""
       }
     },
-    "recently_viewed": {
-      "type": "recently-viewed-products",
-      "settings": {
-        "full_width": true,
-        "products_count": 8,
-        "stack_products": false,
-        "show_progress_bar": true,
-        "products_per_row_mobile": "2",
-        "products_per_row_desktop": 4,
-        "subheading": "",
-        "title": "Récemment consultés",
-        "product_card_background": "#f2f2f2"
-      }
-    },
-    "faq": {
-      "type": "faq",
-      "blocks": {
-        "q1": {
-          "type": "item",
-          "settings": {
-            "title": "Quels sont les délais de livraison ?",
-            "content": "<p>Votre commande est préparée sous 1 à 2 jours ouvrés, puis livrée en 3 à 7 jours ouvrés, soit 4 à 9 jours ouvrés au total. Dès l'expédition, vous recevez un e-mail avec votre numéro de suivi.</p>"
-          }
-        },
-        "q2": {
-          "type": "item",
-          "settings": {
-            "title": "La livraison est-elle gratuite ?",
-            "content": "<p>Oui, la livraison suivie est offerte dès 50 € d'achat. En dessous de ce montant, les frais d'expédition s'élèvent à 6,95 €.</p>"
-          }
-        },
-        "q3": {
-          "type": "item",
-          "settings": {
-            "title": "Comment choisir ma taille ?",
-            "content": "<p>En cas d'hésitation entre deux tailles, écrivez-nous à <a href=\"mailto:info@ginono.com\">info@ginono.com</a> en indiquant vos mensurations : nous vous conseillons avec plaisir. Si la taille ne convient pas, l'échange est possible sur demande.</p>"
-          }
-        },
-        "q4": {
-          "type": "item",
-          "settings": {
-            "title": "Puis-je retourner un article ?",
-            "content": "<p>Bien sûr. Vous disposez de 60 jours après la livraison pour demander un retour. L'article doit être non porté, en parfait état et accompagné de ses étiquettes. Les frais de retour restent à votre charge, sans aucuns frais de restockage.</p>"
-          }
-        },
-        "q5": {
-          "type": "item",
-          "settings": {
-            "title": "Quel est le délai de remboursement ?",
-            "content": "<p>Dès réception et vérification de l'article retourné, le remboursement est effectué sous 7 jours ouvrés. Selon votre banque, quelques jours supplémentaires peuvent être nécessaires.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "q1",
-        "q2",
-        "q3",
-        "q4",
-        "q5"
-      ],
+    "contact": {
+      "type": "contact",
+      "name": "Contact form",
       "settings": {
         "full_width": true,
         "subheading": "",
-        "title": "Des questions sur cet article ?",
-        "content": "<p>Voici les réponses aux questions que l'on nous pose le plus souvent.</p>",
-        "team_avatar": "",
-        "team_avatar_width": 160,
-        "support_hours": "Lun. – ven. : 8h00 – 17h00 · Sam. – dim. : 9h00 – 16h00",
-        "answer_time": "Réponse moyenne sous 12 heures",
-        "button_text": "Nous contacter",
-        "button_url": "shopify://pages/contact",
-        "text_position": "center",
+        "title": "Vous avez des questions ?",
+        "content": "<p>Notre service client vous aide avec plaisir : taille, livraison, retour… Écrivez-nous via ce formulaire ou à <a href=\"mailto:info@ginono.com\">info@ginono.com</a>. Réponse sous 12 heures, 7j/7.</p>",
+        "text_position": "start",
+        "contact_form_size": "large",
         "background": "#f2f2f2",
         "background_gradient": "",
         "text_color": "",
         "heading_color": "",
         "heading_gradient": "",
-        "button_background": "#ffc105",
-        "button_text_color": "#151515",
-        "accordion_background": "#ffffff",
-        "accordion_text_color": "#1a1a1a"
+        "contact_background": "",
+        "contact_text_color": "",
+        "button_background": "",
+        "button_text_color": ""
       }
     }
   },
@@ -326,7 +234,6 @@
     "17683065877a8ffddd",
     "related_products",
     "trust",
-    "recently_viewed",
-    "faq"
+    "contact"
   ]
 }

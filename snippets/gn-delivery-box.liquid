@@ -1,0 +1,55 @@
+{%- doc -%}
+  Ginono – encadré livraison (style Zarado, bordure bleue) avec date estimée réelle :
+  préparation 1–2 j + transit 3–7 j = 4–9 jours ouvrés.
+{%- enddoc -%}
+{%- liquid
+  assign min_days = 4
+  assign max_days = 9
+  assign t = 'now' | date: '%s' | plus: 0
+  assign added = 0
+  assign t_min = blank
+  assign t_max = blank
+  for i in (1..25)
+    assign t = t | plus: 86400
+    assign dow = t | date: '%u' | plus: 0
+    if dow < 6
+      assign added = added | plus: 1
+    endif
+    if added == min_days and t_min == blank
+      assign t_min = t
+    endif
+    if added == max_days
+      assign t_max = t
+      break
+    endif
+  endfor
+  assign fr_days = 'lundi,mardi,mercredi,jeudi,vendredi,samedi,dimanche' | split: ','
+  assign fr_months = 'janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre' | split: ','
+  if t_max != blank
+    assign a_dow = t_min | date: '%u' | minus: 1
+    assign a_mon = t_min | date: '%m' | minus: 1
+    assign b_dow = t_max | date: '%u' | minus: 1
+    assign b_mon = t_max | date: '%m' | minus: 1
+    assign a_day = t_min | date: '%-d'
+    assign b_day = t_max | date: '%-d'
+    assign date_min = fr_days[a_dow] | append: ' ' | append: a_day | append: ' ' | append: fr_months[a_mon]
+    assign date_max = fr_days[b_dow] | append: ' ' | append: b_day | append: ' ' | append: fr_months[b_mon]
+  endif
+-%}
+<div class="gn-delivery-box">
+  <p class="gn-delivery-box__title">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6.5h11v9H2z"/><path d="M13 9.5h4.2l3.3 3.4v2.6H13z"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
+    Livraison suivie (numéro de suivi inclus)
+  </p>
+  {%- if date_max != blank -%}
+    <p class="gn-delivery-box__time">Livraison estimée entre le <span>{{ date_min }}</span> et le <span>{{ date_max }}</span></p>
+  {%- endif -%}
+  <p class="gn-delivery-box__time">Offerte dès 50 € d'achat, sinon 6,95 €.</p>
+</div>
+<style>
+  .gn-delivery-box { border: 2px solid #0f99f5; border-radius: 8px; padding: 12px 15px; background: #fff; display: flex; flex-direction: column; gap: 5px; }
+  .gn-delivery-box p { margin: 0; }
+  .gn-delivery-box__title { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: #474747; line-height: 1.2; }
+  .gn-delivery-box__time { font-size: 13px; color: #474747; line-height: 20px; }
+  .gn-delivery-box__time span { font-weight: 700; color: #039903; }
+</style>
